@@ -24,19 +24,22 @@
 <!-- ========= START REPO TITLE ========= -->
 
 
-<!-- ========= START Institucional INFO ========= -->
-## [Distributed Systems Integrated Project - PUC-SP 5th Semester (2026)]()
-
+<!-- ========= START Institutional INFO ========= -->
+## 🎓 Academic 
 
 <br>
 
-[**Institution:**]() Pontifical Catholic University of São Paulo (PUC‑SP – Humanistic AI & Data Science • 5º Semester • 2026)  <br>
-[**School:**]() FACEI – Faculty of Interdisciplinary Studies  <br>
-[**Course Repo:**]() **DISTRIBUTED SYSTEMS** – 108 Hours  <br>
-**Professor:** [⭐️ **Carlos Eduardo Paes**]()  <br>
-[**Extensionist Activities:**]() Extension projects and workshops using open‑source software and data‑driven consulting to support the community, aligned with the 20 official extension hours of the course.
+**Institution:** Pontifical Catholic University of São Paulo (PUC-SP) — FACEI  
+[**Bachelor’s Program:**]() Humanistic AI & Data Science • 5th Semester • 2026  
+[**Course:**]() AI Security, Cybersecurity & Social Engineering  
+**Professors** [✨ Carlos Eduardo Paes](https://www.linkedin.com/in/carlos-eduardo-de-barros-paes-ph-d-7b137a4/)  and  [✨ Eduardo Savino Gomes]() 
+**Project Authors:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) and [Pedro Vyctor  Almeida](https://www.linkedin.com/in/pedro-vyctor-almeida-285b89273/)
 
-<br><br><br><br>
+<br>
+
+#
+
+<br>
 <!-- ========= END Institucional INFO ========= -->
 
 
