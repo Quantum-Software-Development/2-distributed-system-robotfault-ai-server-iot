@@ -15,7 +15,7 @@
 
 <!-- ========= START REPO TITLE ========= -->
 # <p align="center"> 🕸️  [Distributed Systems]()  / [Project ROBOT Sentinel – Distributed TCP/IP Server with ML for Predictive Diagnostics]()  
-### Distributed TCP/IP Server with ML for Predictive Diagnostics
+###<p align="center">  Distributed TCP/IP Server with ML for Predictive Diagnostics
 
 
 
